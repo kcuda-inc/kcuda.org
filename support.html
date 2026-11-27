@@ -85,180 +85,75 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero py-20 text-white">
-        <div class="content-section px-4 text-center">
-            <h1 class="text-4xl md:text-5xl font-bold mb-4">Support KCUDA</h1>
-            <p class="text-xl md:text-2xl mb-8">A 501(c)(3) Non-Profit Organization</p>
-        </div>
-    </section>
-
-    <!-- Giving Tuesday 2026 -->
-    <section class="py-12 px-4 bg-white">
+    <!-- Annual Appeal (above the fold: photo + pitch + thermometer + CTA) -->
+    <section class="hero text-white py-8 md:py-10 px-4">
         <div class="content-section">
-            <div class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-xl shadow-lg overflow-hidden text-center text-white">
-                <img src="images/states-team-photo.jpg" alt="Brooklyn Tech Support and Brooklyn Disco Tech players and coaches posing together after States" class="w-full h-64 md:h-96 object-cover object-center" loading="lazy">
-                <div class="p-8 md:p-12">
-                <p class="uppercase tracking-wide font-semibold text-indigo-100 mb-2">Annual Appeal 2026</p>
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Giving Tuesday is December 1</h2>
-                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-4">Our annual appeal for Brooklyn Tech Support and Brooklyn Disco Tech opens on Giving Tuesday and runs through December 31. Gifts made on December 1 will be matched by a group of leadership donors, so your gift goes twice as far.</p>
-                <p class="max-w-3xl mx-auto mb-8">Your support funds scholarships for any player who needs one, assistant coaches, tournament entries, field time, and travel, so every student who wants to play can.</p>
-                <a href="https://givebutter.com/kcuda-2026-annual-campaign-m6szx1" target="_blank" class="inline-block bg-white text-indigo-600 hover:bg-gray-100 font-bold py-4 px-8 rounded-lg shadow-lg transition duration-300 text-xl">
-                    Give to KCUDA
-                </a>
-                <p class="text-sm mt-6 opacity-90">KCUDA is a 501(c)(3) non-profit. Gifts are tax-deductible to the extent allowed by law. EIN: 33-3185292</p>
-                </div>
-            </div>
-        </div>
-    </section>
+            <div class="bg-white text-gray-800 rounded-xl shadow-xl overflow-hidden grid md:grid-cols-2">
+                <img src="images/states-team-photo.jpg" alt="Brooklyn Tech Support and Brooklyn Disco Tech players and coaches posing together after States" class="w-full h-56 md:h-full object-cover object-center">
+                <div class="p-6 md:p-8">
+                    <p class="uppercase tracking-wide font-semibold text-indigo-600 text-sm">Annual Appeal 2026 &middot; Giving Tuesday is December 1</p>
+                    <h1 class="text-2xl md:text-3xl font-bold mt-1 mb-3">Help us reach $20,000 for Tech Support and Disco Tech</h1>
+                    <p class="text-gray-700 mb-4">The appeal runs December 1 through December 31. Gifts made on December 1 are matched by a group of leadership donors, so your gift goes twice as far. Your support funds scholarships for any player who needs one, assistant coaches, tournament entries, field time, and travel.</p>
 
-    <!-- Annual Appeal Thermometer (update raised/percent/supporters by hand, as with the HSNI one) -->
-    <section class="py-12 px-4 bg-white">
-        <div class="content-section">
-            <div class="bg-gradient-to-r from-indigo-50 to-purple-50 rounded-xl shadow-lg p-8 border border-indigo-100">
-                <div class="text-center mb-6">
-                    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Help Us Reach $20,000</h2>
-                    <p class="text-indigo-700 font-semibold text-lg">Annual Appeal 2026 for Brooklyn Tech Support and Brooklyn Disco Tech</p>
-                </div>
-
-                <!-- Progress Stats -->
-                <div class="flex justify-between items-end mb-3 max-w-2xl mx-auto">
-                    <div>
-                        <span class="text-3xl md:text-4xl font-bold text-indigo-600">$0</span>
-                        <span class="text-gray-500 ml-1">raised</span>
-                    </div>
-                    <div class="text-right">
-                        <span class="text-gray-500">Goal: </span>
-                        <span class="text-xl font-bold text-gray-700">$20,000</span>
-                    </div>
-                </div>
-
-                <!-- Thermometer Bar -->
-                <div class="max-w-2xl mx-auto mb-3">
-                    <div class="h-8 bg-gray-200 rounded-full overflow-hidden shadow-inner">
-                        <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full transition-all duration-1000 flex items-center justify-end pr-3" style="width: 0%; min-width: 2.5rem;">
-                            <span class="text-white text-sm font-bold">0%</span>
+                    <!-- Thermometer (update raised/percent by hand) -->
+                    <div class="flex justify-between items-end mb-2">
+                        <div>
+                            <span class="text-2xl md:text-3xl font-bold text-indigo-600">$0</span>
+                            <span class="text-gray-500 ml-1">raised</span>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-gray-500">Goal: </span>
+                            <span class="text-lg font-bold text-gray-700">$20,000</span>
                         </div>
                     </div>
-                </div>
+                    <div class="h-6 bg-gray-200 rounded-full overflow-hidden shadow-inner mb-4">
+                        <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full flex items-center justify-end pr-3" style="width: 0%; min-width: 2.5rem;">
+                            <span class="text-white text-xs font-bold">0%</span>
+                        </div>
+                    </div>
 
-                <p class="text-center text-gray-600 text-sm mb-6">The appeal opens December 1 and runs through December 31.</p>
-
-                <!-- Donate CTA -->
-                <div class="text-center">
-                    <a href="https://givebutter.com/kcuda-2026-annual-campaign-m6szx1" target="_blank" class="inline-flex items-center bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-full text-sm font-semibold shadow-md transition duration-300">
+                    <a href="https://givebutter.com/kcuda-2026-annual-campaign-m6szx1" target="_blank" class="block text-center bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg shadow-md transition duration-300 text-lg">
                         Give to the annual appeal
-                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
-                        </svg>
                     </a>
+                    <p class="text-xs text-gray-500 mt-3 text-center">KCUDA is a 501(c)(3) non-profit. Gifts are tax-deductible to the extent allowed by law. EIN: 33-3185292</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Main Content -->
-    <section class="py-16 px-4">
+    <section class="py-10 px-4">
         <div class="content-section">
-            <!-- Why Support Section -->
-            <div class="mb-12">
-                <div class="grid md:grid-cols-3 gap-8">
-                    <div class="bg-white rounded-lg shadow-md p-6">
-                        <div class="text-indigo-600 mb-4">
-                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3">Youth Development</h3>
-                        <p class="text-gray-700">Support middle and high school students in Brooklyn and NYC as they learn teamwork, leadership, and athletic skills through Ultimate.</p>
-                    </div>
-
-                    <div class="bg-white rounded-lg shadow-md p-6">
-                        <div class="text-indigo-600 mb-4">
-                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3">Equipment & Facilities</h3>
-                        <p class="text-gray-700">Your donations help provide discs, jerseys, field equipment, and access to quality practice and tournament facilities.</p>
-                    </div>
-
-                    <div class="bg-white rounded-lg shadow-md p-6">
-                        <div class="text-indigo-600 mb-4">
-                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                            </svg>
-                        </div>
-                        <h3 class="text-xl font-bold mb-3">Tournament Travel</h3>
-                        <p class="text-gray-700">Enable our teams to compete at regional and national tournaments, representing Brooklyn on the ultimate stage.</p>
-                    </div>
+            <!-- Where gifts go -->
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white rounded-lg shadow-md p-5">
+                    <h3 class="text-lg font-bold mb-2 text-indigo-600">Youth Development</h3>
+                    <p class="text-gray-700 text-sm">Support middle and high school students in Brooklyn and NYC as they learn teamwork, leadership, and athletic skills through Ultimate.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-5">
+                    <h3 class="text-lg font-bold mb-2 text-indigo-600">Equipment &amp; Facilities</h3>
+                    <p class="text-gray-700 text-sm">Your donations help provide discs, jerseys, field equipment, and access to quality practice and tournament facilities.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-md p-5">
+                    <h3 class="text-lg font-bold mb-2 text-indigo-600">Tournament Travel</h3>
+                    <p class="text-gray-700 text-sm">Enable our teams to compete at regional and national tournaments, representing Brooklyn on the ultimate stage.</p>
                 </div>
             </div>
 
-            <!-- Donation Button -->
-            <div class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-lg shadow-xl p-12 text-center text-white mb-12">
-                <h2 class="text-3xl font-bold mb-4">Support KCUDA</h2>
-                <p class="text-xl mb-2">KCUDA is a 501(c)(3) non-profit organization supporting Ultimate Frisbee programs across Brooklyn and NYC.</p>
-                <p class="text-lg mb-8">Your tax-deductible donation helps cover equipment, coaching, field access, and tournament travel for our student athletes.</p>
-                <a href="https://givebutter.com/support-kcuda-bwn9s7" target="_blank" class="inline-block bg-white text-indigo-600 hover:bg-gray-100 font-bold py-4 px-8 rounded-lg shadow-lg transition duration-300 text-xl">
-                    Donate Now
-                </a>
-                <p class="text-sm mt-6 opacity-90">Secure donation processing | Federal Tax ID (EIN): 33-3185292</p>
-            </div>
-
-            <!-- Impact Section -->
-            <div class="bg-white rounded-lg shadow-lg p-8">
-                <h2 class="text-3xl font-bold text-center mb-8">Your Impact</h2>
-                <div class="space-y-6 max-w-3xl mx-auto">
-                    <div class="flex items-start">
-                        <div class="flex-shrink-0 bg-indigo-100 rounded-full p-2 mr-4">
-                            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-bold mb-2">Direct Student Support</h3>
-                            <p class="text-gray-700">Funds go directly to supporting students through equipment, coaching, and competitive opportunities.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="flex-shrink-0 bg-indigo-100 rounded-full p-2 mr-4">
-                            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-bold mb-2">Community Building</h3>
-                            <p class="text-gray-700">Help us create an inclusive community that embraces the spirit of the game and personal growth.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="flex-shrink-0 bg-indigo-100 rounded-full p-2 mr-4">
-                            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <h3 class="text-lg font-bold mb-2">Program Growth</h3>
-                            <p class="text-gray-700">Support the expansion of Ultimate programs to more schools and communities across Brooklyn and NYC.</p>
-                        </div>
-                    </div>
+            <!-- General giving + other ways -->
+            <div class="bg-white rounded-lg shadow-md p-6 md:p-8 grid md:grid-cols-2 gap-6 items-center">
+                <div>
+                    <h2 class="text-xl font-bold mb-2">Give any time of year</h2>
+                    <p class="text-gray-700 text-sm mb-4">KCUDA is a 501(c)(3) supporting Ultimate programs across Brooklyn and NYC. Funds go directly to students through equipment, coaching, and competitive opportunities.</p>
+                    <a href="https://givebutter.com/support-kcuda-bwn9s7" target="_blank" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-5 rounded-lg shadow transition duration-300">Donate Now</a>
                 </div>
-            </div>
-
-            <!-- Other Ways to Help -->
-            <div class="mt-12 text-center">
-                <h2 class="text-3xl font-bold mb-6">Other Ways to Help</h2>
-                <p class="text-lg text-gray-700 mb-8 max-w-2xl mx-auto">Not able to donate right now? There are other ways you can support KCUDA and help grow Ultimate in Brooklyn.</p>
-                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6">
-                    <a href="index.html#contact" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition duration-300">
-                        Volunteer with Us
-                    </a>
-                    <a href="https://www.instagram.com/tech_ult/" target="_blank" class="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition duration-300">
-                        Follow & Share
-                    </a>
+                <div>
+                    <h2 class="text-xl font-bold mb-2">Other ways to help</h2>
+                    <p class="text-gray-700 text-sm mb-4">Can't donate right now? You can still help grow Ultimate in Brooklyn.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="index.html#contact" class="bg-gray-800 hover:bg-gray-900 text-white font-semibold py-2 px-5 rounded-lg shadow transition duration-300">Volunteer with Us</a>
+                        <a href="https://www.instagram.com/tech_ult/" target="_blank" class="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold py-2 px-5 rounded-lg shadow transition duration-300">Follow &amp; Share</a>
+                    </div>
                 </div>
             </div>
         </div>
