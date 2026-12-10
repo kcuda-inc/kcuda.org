@@ -43,4 +43,15 @@ URL:https://kcuda.org/tournaments/mid-winter-hat.html
 STATUS:CONFIRMED
 END:VEVENT
 
+BEGIN:VEVENT
+UID:battle-of-the-hudson-2027@kcuda.org
+DTSTAMP:20261210T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:3rd Annual Battle of the Hudson
+DESCRIPTION:NY vs NJ warmup tournament for high school teams. Location\, times and registration details to come.
+URL:https://kcuda.org/tournaments/battle-of-the-hudson.html
+STATUS:CONFIRMED
+END:VEVENT
+
 END:VCALENDAR
