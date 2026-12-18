@@ -19,8 +19,14 @@
         .hero {
             background: linear-gradient(160deg, #1e293b 0%, #14352b 100%);
         }
+        .hero-photo {
+            min-height: 560px;
+            background: linear-gradient(rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.8)),
+                        url('../images/mid-winter-break-classic-2026-photo.jpg') center 60% / cover no-repeat;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+        }
         .tagline { color: #fcd34d; }
-        .register-btn { background: #fcd34d; color: #1e293b; }
+        .register-btn { background: #fcd34d; color: #1e293b; text-shadow: none; }
         .register-btn:hover { background: #fde68a; }
         .info-card {
             border-left: 4px solid #667eea;
@@ -95,24 +101,19 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero text-white py-12 md:py-16 px-4">
-        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-            <div class="text-center md:text-left">
-                <div class="inline-block bg-white bg-opacity-10 rounded-full px-4 py-2 mb-4">
-                    <span class="font-semibold">5th Annual &middot; Registration open</span>
-                </div>
-                <h1 class="text-4xl md:text-5xl font-bold mb-3 leading-tight">Mid Winter Break Classic</h1>
-                <p class="tagline text-xl md:text-2xl font-semibold mb-6">Where legends are born. <span class="font-normal italic opacity-90">(Results may vary.)</span></p>
-                <p class="text-lg md:text-xl mb-2"><strong>Monday, December 28, 2026</strong> &middot; 11 AM&ndash;4 PM</p>
-                <p class="text-lg mb-8 text-gray-200">Prospect Park Parade Ground, Fields 7 &amp; 8 (turf)</p>
-                <a href="https://play.usaultimate.org/events/Mid-Winter-Break-Hat-Tournament-2026/" target="_blank" rel="noopener" class="register-btn inline-block font-bold py-4 px-8 rounded-lg shadow-lg transition duration-300 text-lg">
-                    Register on USA Ultimate
-                </a>
-                <p class="text-sm text-gray-300 mt-3">Register by Sunday 12/27 at 8pm &middot; $15 at check-in</p>
+    <section class="hero-photo text-white px-4 flex items-center">
+        <div class="max-w-4xl mx-auto text-center py-16 md:py-24">
+            <div class="inline-block bg-black bg-opacity-30 rounded-full px-4 py-2 mb-4">
+                <span class="font-semibold">5th Annual &middot; Registration open</span>
             </div>
-            <div>
-                <img src="../images/mid-winter-break-classic-2026.jpg" alt="Mid Winter Break Classic: a big group photo of high school and college players on the Parade Ground turf. Where legends are born, results may vary." class="rounded-lg shadow-2xl w-full max-w-md mx-auto">
-            </div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-3 leading-tight">Mid Winter Break Classic</h1>
+            <p class="tagline text-xl md:text-2xl font-semibold mb-6">Where legends are born. <span class="font-normal italic opacity-90">(Results may vary.)</span></p>
+            <p class="text-lg md:text-xl mb-2"><strong>Monday, December 28, 2026</strong> &middot; 11 AM&ndash;4 PM</p>
+            <p class="text-lg mb-8">Prospect Park Parade Ground, Fields 7 &amp; 8 (turf)</p>
+            <a href="https://play.usaultimate.org/events/Mid-Winter-Break-Hat-Tournament-2026/" target="_blank" rel="noopener" class="register-btn inline-block font-bold py-4 px-8 rounded-lg shadow-lg transition duration-300 text-lg">
+                Register on USA Ultimate
+            </a>
+            <p class="text-sm mt-3">Register by Sunday 12/27 at 8pm &middot; $15 at check-in</p>
         </div>
     </section>
 
