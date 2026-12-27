@@ -45,11 +45,12 @@ END:VEVENT
 
 BEGIN:VEVENT
 UID:mid-winter-break-classic-2026@kcuda.org
-DTSTAMP:20261218T120000Z
-DTSTART:20261228T160000Z
-DTEND:20261228T210000Z
+DTSTAMP:20261227T140000Z
+SEQUENCE:1
+DTSTART:20261229T160000Z
+DTEND:20261229T210000Z
 SUMMARY:5th Annual Mid Winter Break Classic
-DESCRIPTION:7v7 mixed hat tournament for high school players\, college players and recent grads. Check-in 11am\, first pull noon. $15 at check-in. Register on USA Ultimate by Sun 12/27 8pm. More info: https://kcuda.org/tournaments/mid-winter-hat.html
+DESCRIPTION:7v7 mixed hat tournament for high school players\, college players and recent grads. Check-in 11am\, first pull noon. Moved from 12/28 due to weather. $10 at check-in. Register on USA Ultimate\, or bring your USAU number. More info: https://kcuda.org/tournaments/mid-winter-hat.html
 LOCATION:Prospect Park Parade Ground Fields 7 & 8\, Brooklyn\, NY
 URL:https://kcuda.org/tournaments/mid-winter-hat.html
 STATUS:CONFIRMED
